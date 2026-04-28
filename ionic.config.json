@@ -1,0 +1,7 @@
+{
+  "name": "frontendAmonestaciones",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
