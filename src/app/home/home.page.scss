@@ -1,0 +1,163 @@
+/* ===============================
+   FONDO GENERAL
+=============================== */
+ion-content {
+  --background: url(../../assets/logo_santamonica.png) no-repeat center center fixed #f4f6f9;
+  --background-size: 90px 90px;
+  
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ===============================
+   CARD PRINCIPAL
+=============================== */
+ion-card {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 10px;
+
+  border-radius: 10px;
+  background: #ffffff;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   HEADER
+=============================== */
+ion-card-header {
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 10px;
+}
+
+ion-card-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2937; /* gris oscuro */
+  text-align: center;
+}
+
+/* ===============================
+   ITEMS (FORMULARIO)
+=============================== */
+ion-item {
+  --background: transparent;
+  --padding-start: 0;
+
+  margin-bottom: 16px;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* LABELS */
+ion-label {
+  font-size: 22px;
+  font-weight: 600;
+  color: #000 !important; /* FORZAMOS NEGRO */
+}
+
+ion-label[position="stacked"] {
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* IMPORTANTE: Ionic usa shadow DOM */
+ion-label::part(native) {
+  color: #000 !important;
+}
+
+/* INPUTS */
+ion-input,
+ion-textarea,
+ion-select {
+  --background: #f9fafb;
+  --padding-start: 10px;
+  --padding-end: 10px;
+
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+
+  font-size: 14px;
+  color: #111827;
+}
+
+/* INPUT FOCUS */
+ion-input:focus-within,
+ion-textarea:focus-within,
+ion-select:focus-within {
+  border: 1px solid #2563eb; /* azul institucional */
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* ===============================
+   ROWS (FECHA / HORA)
+=============================== */
+ion-row {
+  margin-top: 10px;
+}
+
+ion-col {
+  padding: 0 5px;
+}
+
+/* ===============================
+   TEXTAREA
+=============================== */
+ion-textarea {
+  min-height: 100px;
+}
+
+/* ===============================
+   BOTÓN PRINCIPAL
+=============================== */
+ion-button {
+  --background: #2563eb; /* azul profesional */
+  --color: #ffffff;
+  --border-radius: 6px;
+
+  font-weight: 600;
+  font-size: 15px;
+
+  margin-top: 20px;
+
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+  transition: all 0.2s ease;
+}
+
+/* HOVER */
+ion-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.3);
+}
+
+/* CLICK */
+ion-button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.2);
+}
+
+/* BOTÓN DESACTIVADO */
+ion-button[disabled] {
+  --background: #9ca3af;
+  box-shadow: none;
+}
+
+/* ===============================
+   ICONO BOTÓN
+=============================== */
+ion-icon {
+  font-size: 18px;
+}
+
+/* ===============================
+   RESPONSIVE
+=============================== */
+@media (max-width: 768px) {
+  ion-card {
+    margin: 20px;
+  }
+
+  ion-card-title {
+    font-size: 18px;
+  }
+}
